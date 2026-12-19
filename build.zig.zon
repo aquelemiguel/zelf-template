@@ -5,8 +5,8 @@
     .minimum_zig_version = "0.17.1",
     .dependencies = .{
         .zelf = .{
-            .url = "git+https://github.com/aquelemiguel/zelf?ref=main#0a5f1d668c612373037ad51f243cd9e3114b2526",
-            .hash = "zelf-0.1.0-OXOzWXNAAACkasjnIqlrfp2jRM8Lem5mM0_cN-acui6t",
+            .url = "git+https://github.com/aquelemiguel/zelf?ref=main#abdfe3ef66092a7b7646a81b97f48119d6c478f0",
+            .hash = "zelf-0.1.0-OXOzWTVCAAAYfVJS7eFA3aJBFaM-89aerwAo0JxN8WoS",
         },
     },
     .paths = .{
